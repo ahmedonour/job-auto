@@ -4,7 +4,7 @@
   import { session } from '../lib/store';
   import { supabase } from '../lib/supabaseClient';
   import type { Session } from '@supabase/supabase-js';
-  import logo from '$lib/assets/favicon.jpg';
+  import logo from '$lib/assets/logo.png';
 
   onMount(() => {
     supabase.auth.getSession().then(({ data }) => {
@@ -34,6 +34,7 @@
   <meta property="og:title" content="JobAuto - Automated Job Application" />
   <meta property="og:description" content="Automate your job search and application process with JobAuto. Upload your CV, find jobs, and apply with ease." />
   <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.jpg" type="image/jpeg">
   <!-- Add og:image and og:url if you have them -->
   <!-- <meta property="og:image" content="[URL to an image for social sharing]" /> -->
   <!-- <meta property="og:url" content="[Canonical URL of your site]" /> -->
@@ -75,7 +76,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 1rem 1.5rem;
-    background-color: var(--container-bg);
+    background-color: #f0f0f0;
     box-shadow: 0 2px 4px rgba(0,0,0,0.05);
   }
   .logo {
